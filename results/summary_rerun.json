@@ -1,0 +1,54 @@
+{
+ "sonnet": {
+  "spearman": [
+   0.361,
+   0.346,
+   0.298,
+   0.293
+  ],
+  "spearman_range": 0.068,
+  "spearman_sd": 0.034,
+  "pairwise": [
+   0.632,
+   0.605,
+   0.559,
+   0.572
+  ],
+  "pairwise_range": 0.072,
+  "pairwise_sd": 0.033,
+  "share_5": [
+   0.75,
+   0.81,
+   0.81,
+   0.77
+  ],
+  "run_vs_run_spearman": 0.722,
+  "run_vs_run_exact": 0.889
+ },
+ "opus": {
+  "spearman": [
+   0.308,
+   0.322,
+   0.339,
+   0.24
+  ],
+  "spearman_range": 0.098,
+  "spearman_sd": 0.043,
+  "pairwise": [
+   0.599,
+   0.572,
+   0.625,
+   0.553
+  ],
+  "pairwise_range": 0.072,
+  "pairwise_sd": 0.031,
+  "share_5": [
+   0.76,
+   0.83,
+   0.74,
+   0.79
+  ],
+  "run_vs_run_spearman": 0.812,
+  "run_vs_run_exact": 0.911
+ }
+}
