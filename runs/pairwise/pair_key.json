@@ -1,0 +1,602 @@
+{
+ "p000": {
+  "bubble": "balloon_dream-033-0",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p001": {
+  "bubble": "balloon_dream-033-0",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p002": {
+  "bubble": "balloon_dream-033-0",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p003": {
+  "bubble": "balloon_dream-033-1",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p004": {
+  "bubble": "balloon_dream-033-1",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p005": {
+  "bubble": "balloon_dream-033-1",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p006": {
+  "bubble": "balloon_dream-033-2",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p007": {
+  "bubble": "balloon_dream-033-2",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p008": {
+  "bubble": "balloon_dream-033-2",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p009": {
+  "bubble": "balloon_dream-033-3",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p010": {
+  "bubble": "balloon_dream-033-3",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p011": {
+  "bubble": "balloon_dream-033-3",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p012": {
+  "bubble": "balloon_dream-033-4",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p013": {
+  "bubble": "balloon_dream-033-4",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p014": {
+  "bubble": "balloon_dream-033-4",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p015": {
+  "bubble": "balloon_dream-033-5",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p016": {
+  "bubble": "balloon_dream-033-5",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p017": {
+  "bubble": "balloon_dream-033-5",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p018": {
+  "bubble": "boureisougi-030-0",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p019": {
+  "bubble": "boureisougi-030-0",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p020": {
+  "bubble": "boureisougi-030-0",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p021": {
+  "bubble": "boureisougi-030-1",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p022": {
+  "bubble": "boureisougi-030-1",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p023": {
+  "bubble": "boureisougi-030-1",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p024": {
+  "bubble": "boureisougi-030-2",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p025": {
+  "bubble": "boureisougi-030-2",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p026": {
+  "bubble": "boureisougi-030-2",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p027": {
+  "bubble": "boureisougi-030-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p028": {
+  "bubble": "boureisougi-030-3",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p029": {
+  "bubble": "boureisougi-030-3",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p030": {
+  "bubble": "boureisougi-030-4",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p031": {
+  "bubble": "boureisougi-030-4",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p032": {
+  "bubble": "boureisougi-030-4",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p033": {
+  "bubble": "boureisougi-030-5",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p034": {
+  "bubble": "boureisougi-030-5",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p035": {
+  "bubble": "boureisougi-030-5",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p036": {
+  "bubble": "rasetugari-007-0",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p037": {
+  "bubble": "rasetugari-007-0",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p038": {
+  "bubble": "rasetugari-007-0",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p039": {
+  "bubble": "rasetugari-007-1",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p040": {
+  "bubble": "rasetugari-007-1",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p041": {
+  "bubble": "rasetugari-007-1",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p042": {
+  "bubble": "rasetugari-007-2",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p043": {
+  "bubble": "rasetugari-007-2",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p044": {
+  "bubble": "rasetugari-007-2",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p045": {
+  "bubble": "rasetugari-007-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p046": {
+  "bubble": "rasetugari-007-3",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p047": {
+  "bubble": "rasetugari-007-3",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p048": {
+  "bubble": "rasetugari-007-4",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p049": {
+  "bubble": "rasetugari-007-4",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p050": {
+  "bubble": "rasetugari-007-4",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p051": {
+  "bubble": "tencho_isoro-031-0",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p052": {
+  "bubble": "tencho_isoro-031-0",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p053": {
+  "bubble": "tencho_isoro-031-0",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p054": {
+  "bubble": "tencho_isoro-031-1",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p055": {
+  "bubble": "tencho_isoro-031-1",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p056": {
+  "bubble": "tencho_isoro-031-1",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p057": {
+  "bubble": "tencho_isoro-031-2",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p058": {
+  "bubble": "tencho_isoro-031-2",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p059": {
+  "bubble": "tencho_isoro-031-2",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p060": {
+  "bubble": "tencho_isoro-031-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p061": {
+  "bubble": "tencho_isoro-031-3",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p062": {
+  "bubble": "tencho_isoro-031-3",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p063": {
+  "bubble": "tencho_isoro-031-4",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p064": {
+  "bubble": "tencho_isoro-031-4",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p065": {
+  "bubble": "tencho_isoro-031-4",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p066": {
+  "bubble": "tencho_isoro-031-5",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p067": {
+  "bubble": "tencho_isoro-031-5",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p068": {
+  "bubble": "tencho_isoro-031-5",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p069": {
+  "bubble": "tojime_no_siora-029-0",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p070": {
+  "bubble": "tojime_no_siora-029-0",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p071": {
+  "bubble": "tojime_no_siora-029-0",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p072": {
+  "bubble": "tojime_no_siora-029-1",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p073": {
+  "bubble": "tojime_no_siora-029-1",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p074": {
+  "bubble": "tojime_no_siora-029-1",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p075": {
+  "bubble": "tojime_no_siora-029-2",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p076": {
+  "bubble": "tojime_no_siora-029-2",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p077": {
+  "bubble": "tojime_no_siora-029-2",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p078": {
+  "bubble": "tojime_no_siora-029-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p079": {
+  "bubble": "tojime_no_siora-029-3",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p080": {
+  "bubble": "tojime_no_siora-029-3",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p081": {
+  "bubble": "tojime_no_siora-029-4",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p082": {
+  "bubble": "tojime_no_siora-029-4",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p083": {
+  "bubble": "tojime_no_siora-029-4",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p084": {
+  "bubble": "tojime_no_siora-029-5",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p085": {
+  "bubble": "tojime_no_siora-029-5",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p086": {
+  "bubble": "tojime_no_siora-029-5",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p087": {
+  "bubble": "balloon_dream-025-0",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p088": {
+  "bubble": "balloon_dream-025-0",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p089": {
+  "bubble": "balloon_dream-025-0",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p090": {
+  "bubble": "balloon_dream-025-1",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p091": {
+  "bubble": "balloon_dream-025-1",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p092": {
+  "bubble": "balloon_dream-025-1",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p093": {
+  "bubble": "balloon_dream-025-2",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p094": {
+  "bubble": "balloon_dream-025-2",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p095": {
+  "bubble": "balloon_dream-025-2",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p096": {
+  "bubble": "balloon_dream-025-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p097": {
+  "bubble": "balloon_dream-025-3",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p098": {
+  "bubble": "balloon_dream-025-3",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p099": {
+  "bubble": "balloon_dream-025-4",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p100": {
+  "bubble": "balloon_dream-025-4",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p101": {
+  "bubble": "balloon_dream-025-4",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p102": {
+  "bubble": "boureisougi-033-0",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p103": {
+  "bubble": "boureisougi-033-0",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p104": {
+  "bubble": "boureisougi-033-0",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p105": {
+  "bubble": "boureisougi-033-1",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p106": {
+  "bubble": "boureisougi-033-1",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p107": {
+  "bubble": "boureisougi-033-1",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p108": {
+  "bubble": "boureisougi-033-2",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p109": {
+  "bubble": "boureisougi-033-2",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p110": {
+  "bubble": "boureisougi-033-2",
+  "first": "S3",
+  "second": "S2"
+ },
+ "p111": {
+  "bubble": "boureisougi-033-3",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p112": {
+  "bubble": "boureisougi-033-3",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p113": {
+  "bubble": "boureisougi-033-3",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p114": {
+  "bubble": "boureisougi-033-4",
+  "first": "S2",
+  "second": "S1"
+ },
+ "p115": {
+  "bubble": "boureisougi-033-4",
+  "first": "S1",
+  "second": "S3"
+ },
+ "p116": {
+  "bubble": "boureisougi-033-4",
+  "first": "S2",
+  "second": "S3"
+ },
+ "p117": {
+  "bubble": "boureisougi-033-5",
+  "first": "S1",
+  "second": "S2"
+ },
+ "p118": {
+  "bubble": "boureisougi-033-5",
+  "first": "S3",
+  "second": "S1"
+ },
+ "p119": {
+  "bubble": "boureisougi-033-5",
+  "first": "S3",
+  "second": "S2"
+ }
+}

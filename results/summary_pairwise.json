@@ -1,0 +1,43 @@
+{
+ "n_pairs": 76,
+ "sonnet": {
+  "direct": 0.645,
+  "baseline_runs": [
+   0.632,
+   0.605,
+   0.559,
+   0.572
+  ],
+  "diff_vs_baseline_mean": 0.053,
+  "diff_ci": [
+   -0.059,
+   0.165
+  ],
+  "order_consistency_all120": 0.942,
+  "position_A_win_rate": 0.517,
+  "same_answers": 66,
+  "acc_on_consistent": 0.657,
+  "n_consistent": 70,
+  "success": false
+ },
+ "opus": {
+  "direct": 0.632,
+  "baseline_runs": [
+   0.599,
+   0.572,
+   0.625,
+   0.553
+  ],
+  "diff_vs_baseline_mean": 0.044,
+  "diff_ci": [
+   -0.071,
+   0.164
+  ],
+  "order_consistency_all120": 0.983,
+  "position_A_win_rate": 0.5,
+  "same_answers": 66,
+  "acc_on_consistent": 0.635,
+  "n_consistent": 74,
+  "success": false
+ }
+}
