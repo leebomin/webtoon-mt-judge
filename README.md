@@ -94,6 +94,22 @@ python src/analyze.py                                   # 일치도
 - **바로 고르게 하면 무승부(76쌍 중 37–51 → 2–6)는 사라졌지만 일치율은 거의 그대로였습니다.** 순서 편향은 거의 없었습니다(두 순서 일치 94–98%). 결과를 본 뒤 계산한 참고값으로, 점수 판정이 우열을 가린 쌍의 정답률은 64–81%, 바로 고르기는 64–66%였습니다. 점수 판정이 비긴 쌍은 판정도 가르기 어려운 쌍이었고, 억지로 고르면 사람과 반반으로 갈렸습니다.
 - 세 실험 모두 방향은 맞았지만 흔들림을 넘지 못했습니다. 말풍선 40개 · 평가자 1명으로는 방법 간 차이를 가르기 어렵고, 평가자나 말풍선을 늘리는 편이 다음 방법 변경보다 효과가 클 것으로 보입니다.
 
+### 말투 규칙: 종결어미로 반말 · 존댓말 검사
+
+식자에서는 "단어 중간 끊김 수" 규칙 하나가 Opus 판정만큼 맞았습니다. 번역의 말투도 규칙으로 되는지 봤습니다(계획 `runs/tone_rule/PLAN.md`). 일본어 원문의 경어 표지(です · ます · いえ 등)로 기대 수준을, 한국어 종결어미(요 · 니다 / 해 · 야 · 지 · 다 등)로 번역 수준을 정해, 둘이 다르면 표시합니다(`src/tone_rule.py`, 인물 관계표는 쓰지 않음).
+
+| 비교 (120칸) | 표시 수 | 기준 수 | 겹침 |
+|---|---|---|---|
+| 규칙 vs 판정 합의 (판정 4개 중 3개 이상이 "말투" 태그) | 1 | 7 | 1 |
+| 규칙 vs 사람 "말투" 태그 | 1 | 18 | 0 |
+| 판정 합의 vs 사람 "말투" 태그 | 7 | 18 | 1 |
+
+- **미리 정한 기준(판정 합의 대비 정밀도 · 재현율 0.5 이상)은 충족하지 못했습니다.** 규칙이 잡은 것은 「아, 아냐!」 하나뿐이었고, 판정 4개 모두 같은 칸을 잡았습니다.
+- **번역에서 반말 · 존댓말이 통째로 뒤집힌 경우가 거의 없었습니다.** 세 시스템 모두 원문의 경어 수준은 대부분 지켰고, 120칸 중 뒤집힌 것은 이 하나였습니다.
+- **"말투"라는 같은 태그가 서로 다른 것을 가리켰습니다.** 결과를 본 뒤 칸을 하나씩 확인해 보면, 판정은 주로 호칭(兄様를 「형」으로, お姉さん을 「언니」로)과 격식 수준(습니다 / 요)에 태그를 달았고, 사람은 주로 인물의 말버릇(「거냐 / 거야」, 서술체 「~다 / ~지」)에 달았습니다. 판정 합의와 사람 태그가 겹친 칸은 1개였습니다.
+- 결과 3번("말투는 판정이 더 일관되게 잡았다")은 반말 · 존댓말이 뒤집힌 명확한 경우에는 맞지만, 말버릇 같은 미묘한 말투까지 판정이 사람과 같게 본다는 뜻은 아닙니다. 규칙도 그 명확한 경우만 잡습니다.
+- 규칙을 만든 말풍선과 평가한 말풍선이 같습니다(40개라 따로 떼지 않음).
+
 ## 식자(typesetting) 평가: 말풍선에 넣는 방식
 
 번역문이 같아도 말풍선에 어떻게 넣느냐에 따라 읽기 편한 정도가 달라집니다. 일본어 원문은 세로쓰기라 글상자가 좁고 길어서, 한국어 가로쓰기를 그 자리에 그대로 넣으면 단어가 끊기거나 글자가 작아집니다. 그래서 **같은 번역문을 넣는 방식만 바꿔** 사람이 느끼는 식자 품질이 어떻게 달라지는지, 그리고 VLM 판정과 단순 규칙 지표 중 무엇이 사람 판단을 더 잘 따라가는지 봤습니다. 계획은 결과를 보기 전에 `runs/typeset/PLAN.md`에 적었습니다.
@@ -190,5 +206,5 @@ python src/analyze_typeset.py                           # 결과
 
 - `data/eval_set.json` 평가셋(말풍선 위치 · 일본어 원문 · 공식 영어 번역), `data/context.json` 인물 관계표
 - `runs/translate_S*.json` 번역 결과, `runs/judge_*.json` 판정 결과, `runs/blind_key.json` · `human_key.json` 시스템 가림 키
-- `results/human_ratings.json` 사람 평가 원본(점수 · 태그 · 근거), `results/summary.json` 일치도, `results/disagreements.json` 2점 이상 어긋난 사례, `results/summary_v3.json` 점수 나누기 비교, `runs/rerun/` 실행 간 흔들림(계획 · 재실행 판정), `results/summary_rerun.json`, `runs/calib/` 번역 판정 보정(계획 · 프롬프트 · 판정), `results/summary_calib_text.json`, `runs/pairwise/` 바로 고르기(계획 · 프롬프트 · 쌍 키 · 판정), `results/summary_pairwise.json`
+- `results/human_ratings.json` 사람 평가 원본(점수 · 태그 · 근거), `results/summary.json` 일치도, `results/disagreements.json` 2점 이상 어긋난 사례, `results/summary_v3.json` 점수 나누기 비교, `runs/rerun/` 실행 간 흔들림(계획 · 재실행 판정), `results/summary_rerun.json`, `runs/calib/` 번역 판정 보정(계획 · 프롬프트 · 판정), `results/summary_calib_text.json`, `runs/pairwise/` 바로 고르기(계획 · 프롬프트 · 쌍 키 · 판정), `results/summary_pairwise.json`, `runs/tone_rule/PLAN.md` · `src/tone_rule.py` 말투 규칙, `results/summary_tone_rule.json`
 - 식자: `runs/typeset/PLAN.md` 사전 계획, `runs/typeset/judge_*.json` VLM 판정, `runs/typeset/blind_key.json` · `repeat_key.json` 가림 키, `runs/typeset_metrics.json` 규칙 지표, `results/typeset_ratings.json` 사람 평가 원본, `results/summary_typeset.json` 결과. 보정: `runs/typeset_calib/`(계획 · 예시/평가 분할 · 판정), `results/summary_calib.json`. 식자 이미지(`data/typeset/`, 조각)는 원본 페이지가 들어 있어 저장소에 넣지 않고 위 명령으로 다시 만듭니다

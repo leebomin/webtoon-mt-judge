@@ -1,0 +1,196 @@
+{
+ "rule_vs_judge_consensus": {
+  "flags": 1,
+  "gold": 7,
+  "tp": 1,
+  "precision": 1.0,
+  "recall": 0.14
+ },
+ "rule_vs_human": {
+  "flags": 1,
+  "gold": 18,
+  "tp": 0,
+  "precision": 0.0,
+  "recall": 0.0
+ },
+ "judge_consensus_vs_human": {
+  "flags": 7,
+  "gold": 18,
+  "tp": 1,
+  "precision": 0.14,
+  "recall": 0.06
+ },
+ "flagged": [
+  {
+   "bubble": "balloon_dream-033-3",
+   "system": "S2",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "human_score": 5
+  }
+ ],
+ "human_score_flagged": 5,
+ "human_score_unflagged": 4.2,
+ "judge_consensus_cells": [
+  {
+   "bubble": "balloon_dream-033-3",
+   "system": "S2",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": true
+  },
+  {
+   "bubble": "rasetugari-007-0",
+   "system": "S3",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": false
+  },
+  {
+   "bubble": "rasetugari-007-0",
+   "system": "S1",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": false
+  },
+  {
+   "bubble": "rasetugari-007-1",
+   "system": "S3",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": false
+  },
+  {
+   "bubble": "rasetugari-007-1",
+   "system": "S1",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-033-1",
+   "system": "S2",
+   "judges_tagged": 4,
+   "human_tag": true,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-033-5",
+   "system": "S2",
+   "judges_tagged": 4,
+   "human_tag": false,
+   "rule": false
+  }
+ ],
+ "human_tagged_cells": [
+  {
+   "bubble": "balloon_dream-033-2",
+   "system": "S2",
+   "judges_tagged": 1,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-033-3",
+   "system": "S3",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-033-3",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-030-2",
+   "system": "S2",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-030-5",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "rasetugari-007-4",
+   "system": "S2",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "rasetugari-007-4",
+   "system": "S3",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "tencho_isoro-031-4",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "tencho_isoro-031-5",
+   "system": "S2",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "tencho_isoro-031-5",
+   "system": "S3",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "tojime_no_siora-029-4",
+   "system": "S3",
+   "judges_tagged": 1,
+   "rule": false
+  },
+  {
+   "bubble": "tojime_no_siora-029-5",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-025-1",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-025-2",
+   "system": "S2",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-025-4",
+   "system": "S2",
+   "judges_tagged": 2,
+   "rule": false
+  },
+  {
+   "bubble": "balloon_dream-025-4",
+   "system": "S1",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-033-1",
+   "system": "S3",
+   "judges_tagged": 0,
+   "rule": false
+  },
+  {
+   "bubble": "boureisougi-033-1",
+   "system": "S2",
+   "judges_tagged": 4,
+   "rule": false
+  }
+ ],
+ "success": false
+}
