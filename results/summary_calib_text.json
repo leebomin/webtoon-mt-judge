@@ -1,0 +1,95 @@
+{
+ "n_test": 32,
+ "human_mean": 4.19,
+ "human_share_5": 0.44,
+ "sonnet": {
+  "baseline_4runs": {
+   "spearman_runs": [
+    0.264,
+    0.268,
+    0.204,
+    0.154
+   ],
+   "pairwise_runs": [
+    0.602,
+    0.602,
+    0.547,
+    0.539
+   ],
+   "mean": 4.7,
+   "share_5": 0.78
+  },
+  "calibrated_2runs": {
+   "spearman_runs": [
+    0.327,
+    0.299
+   ],
+   "pairwise_runs": [
+    0.625,
+    0.617
+   ],
+   "mean": 4.64,
+   "share_5": 0.73
+  },
+  "diff_spearman": {
+   "mean": 0.09,
+   "ci": [
+    -0.039,
+    0.245
+   ]
+  },
+  "diff_pairwise": {
+   "mean": 0.049,
+   "ci": [
+    -0.009,
+    0.109
+   ]
+  },
+  "success": false
+ },
+ "opus": {
+  "baseline_4runs": {
+   "spearman_runs": [
+    0.177,
+    0.201,
+    0.233,
+    0.156
+   ],
+   "pairwise_runs": [
+    0.578,
+    0.555,
+    0.609,
+    0.547
+   ],
+   "mean": 4.69,
+   "share_5": 0.78
+  },
+  "calibrated_2runs": {
+   "spearman_runs": [
+    0.311,
+    0.303
+   ],
+   "pairwise_runs": [
+    0.633,
+    0.602
+   ],
+   "mean": 4.65,
+   "share_5": 0.75
+  },
+  "diff_spearman": {
+   "mean": 0.115,
+   "ci": [
+    -0.002,
+    0.265
+   ]
+  },
+  "diff_pairwise": {
+   "mean": 0.045,
+   "ci": [
+    -0.006,
+    0.097
+   ]
+  },
+  "success": false
+ }
+}
