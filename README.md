@@ -110,6 +110,21 @@ python src/analyze.py                                   # 일치도
 - 결과 3번("말투는 판정이 더 일관되게 잡았다")은 반말 · 존댓말이 뒤집힌 명확한 경우에는 맞지만, 말버릇 같은 미묘한 말투까지 판정이 사람과 같게 본다는 뜻은 아닙니다. 규칙도 그 명확한 경우만 잡습니다.
 - 규칙을 만든 말풍선과 평가한 말풍선이 같습니다(40개라 따로 떼지 않음).
 
+### Claude가 아닌 판정: Gemini
+
+지금까지 번역 · 판정이 모두 Claude라, 판정이 후하고 사람과 약하게 맞는 것이 Claude만의 특성인지 Gemini로 확인했습니다(계획 `runs/gemini/PLAN.md`). 처음에는 Gemini 4 Hydrogen을 쓰려 했지만 혼잡(503)과 무료 한도(429)로 응답이 없어, 결과를 보기 전에 실제로 응답한 `gemini-3.6-flash`로 바꿨습니다. API(`src/run_api.py`, temperature 0)로 같은 프롬프트 · 텍스트만 입력을 쪽 단위로 2번 돌렸습니다.
+
+| 판정 (텍스트만) | Spearman ρ | 우열 일치율 | 5점 비율 | 시스템 순위 |
+|---|---|---|---|---|
+| Gemini 3.6 Flash (2번) | **0.40 · 0.44** | 0.64 · 0.66 | 77% · 74% | S1 > S2 ≥ S3 |
+| Claude Sonnet · Opus (8번) | 0.24 – 0.36 | 0.55 – 0.63 | 74 – 83% | 대부분 S1 > S3 > S2 |
+| 참고: 사람 | – | – | 47% | S1 > S3 > S2 |
+
+- **Gemini는 두 번 모두 Claude 8번 실행보다 사람과 더 잘 맞았습니다**(미리 정한 기준: 두 번 모두 Claude 범위 밖). 다만 Claude 최고값(0.36)과의 차이가 0.04–0.08로 실행 간 흔들림 폭과 비슷하고, Gemini는 2번뿐이라 확정적이지 않습니다. 실행 방식도 다릅니다(Gemini는 API로 쪽 단위, Claude는 에이전트로 40개 한 번에).
+- **후한 점수는 Claude만의 특성이 아니었습니다.** Gemini도 74–77%에 5점을 줬습니다(사람 47%).
+- **시스템 순위는 오히려 덜 맞았습니다.** 사람은 S3(Sonnet · 한 줄씩)를 S2(Haiku · 이미지)보다 높게 봤지만, Gemini는 두 번 모두 S2를 S3과 같거나 높게 봤습니다.
+- 번역이 모두 Claude라, Claude 판정이 Claude 번역을 더 좋게 보는지(자기 선호)는 이 실험으로 알 수 없습니다.
+
 ## 식자(typesetting) 평가: 말풍선에 넣는 방식
 
 번역문이 같아도 말풍선에 어떻게 넣느냐에 따라 읽기 편한 정도가 달라집니다. 일본어 원문은 세로쓰기라 글상자가 좁고 길어서, 한국어 가로쓰기를 그 자리에 그대로 넣으면 단어가 끊기거나 글자가 작아집니다. 그래서 **같은 번역문을 넣는 방식만 바꿔** 사람이 느끼는 식자 품질이 어떻게 달라지는지, 그리고 VLM 판정과 단순 규칙 지표 중 무엇이 사람 판단을 더 잘 따라가는지 봤습니다. 계획은 결과를 보기 전에 `runs/typeset/PLAN.md`에 적었습니다.
@@ -206,5 +221,5 @@ python src/analyze_typeset.py                           # 결과
 
 - `data/eval_set.json` 평가셋(말풍선 위치 · 일본어 원문 · 공식 영어 번역), `data/context.json` 인물 관계표
 - `runs/translate_S*.json` 번역 결과, `runs/judge_*.json` 판정 결과, `runs/blind_key.json` · `human_key.json` 시스템 가림 키
-- `results/human_ratings.json` 사람 평가 원본(점수 · 태그 · 근거), `results/summary.json` 일치도, `results/disagreements.json` 2점 이상 어긋난 사례, `results/summary_v3.json` 점수 나누기 비교, `runs/rerun/` 실행 간 흔들림(계획 · 재실행 판정), `results/summary_rerun.json`, `runs/calib/` 번역 판정 보정(계획 · 프롬프트 · 판정), `results/summary_calib_text.json`, `runs/pairwise/` 바로 고르기(계획 · 프롬프트 · 쌍 키 · 판정), `results/summary_pairwise.json`, `runs/tone_rule/PLAN.md` · `src/tone_rule.py` 말투 규칙, `results/summary_tone_rule.json`
+- `results/human_ratings.json` 사람 평가 원본(점수 · 태그 · 근거), `results/summary.json` 일치도, `results/disagreements.json` 2점 이상 어긋난 사례, `results/summary_v3.json` 점수 나누기 비교, `runs/rerun/` 실행 간 흔들림(계획 · 재실행 판정), `results/summary_rerun.json`, `runs/calib/` 번역 판정 보정(계획 · 프롬프트 · 판정), `results/summary_calib_text.json`, `runs/pairwise/` 바로 고르기(계획 · 프롬프트 · 쌍 키 · 판정), `results/summary_pairwise.json`, `runs/tone_rule/PLAN.md` · `src/tone_rule.py` 말투 규칙, `results/summary_tone_rule.json`, `runs/gemini/` Gemini 판정(계획 · 판정), `results/summary_gemini.json`
 - 식자: `runs/typeset/PLAN.md` 사전 계획, `runs/typeset/judge_*.json` VLM 판정, `runs/typeset/blind_key.json` · `repeat_key.json` 가림 키, `runs/typeset_metrics.json` 규칙 지표, `results/typeset_ratings.json` 사람 평가 원본, `results/summary_typeset.json` 결과. 보정: `runs/typeset_calib/`(계획 · 예시/평가 분할 · 판정), `results/summary_calib.json`. 식자 이미지(`data/typeset/`, 조각)는 원본 페이지가 들어 있어 저장소에 넣지 않고 위 명령으로 다시 만듭니다

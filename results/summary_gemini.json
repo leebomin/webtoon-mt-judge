@@ -1,0 +1,54 @@
+{
+ "gemini": {
+  "flash36_g1": {
+   "spearman": 0.397,
+   "pairwise": 0.638,
+   "share_5": 0.77,
+   "mean": 4.63,
+   "system_mean": {
+    "S1": 4.7,
+    "S2": 4.6,
+    "S3": 4.6
+   }
+  },
+  "flash36_g2": {
+   "spearman": 0.436,
+   "pairwise": 0.658,
+   "share_5": 0.74,
+   "mean": 4.59,
+   "system_mean": {
+    "S1": 4.75,
+    "S2": 4.53,
+    "S3": 4.5
+   }
+  }
+ },
+ "claude_range": {
+  "spearman": [
+   0.24,
+   0.361
+  ],
+  "pairwise": [
+   0.553,
+   0.632
+  ],
+  "share_5": [
+   0.74,
+   0.83
+  ]
+ },
+ "human": {
+  "share_5": 0.47,
+  "system_mean": {
+   "S1": 4.35,
+   "S2": 4.05,
+   "S3": 4.22
+  }
+ },
+ "gemini_run_vs_run_exact": 0.908,
+ "gemini_vs_claude_mean_spearman": 0.659,
+ "outside_claude_range": {
+  "spearman": true,
+  "share_5": false
+ }
+}
